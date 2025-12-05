@@ -1,0 +1,16 @@
+.card {
+  border-radius: 20px !important;
+}
+
+input.form-control {
+  border-radius: 10px !important;
+}
+
+.btn {
+  border-radius: 10px !important;
+  font-weight: 600;
+}
+
+.modal-content {
+  border-radius: 18px !important;
+}
